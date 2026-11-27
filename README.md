@@ -149,3 +149,8 @@ while(player):
 
 ## Output:
 <img width="590" height="530" alt="image" src="https://github.com/user-attachments/assets/6b1a43c2-e1c3-430e-9547-9647c46f9bc7" />
+
+## Result:
+Thus the program to solve Wumpus World Problem using Python demonstrating Inferences from Propositional Logic has been executed succesfully.
+
+
